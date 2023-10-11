@@ -6,7 +6,7 @@ Name-----------------------Roll no                                              
 Awais khan-----------------BSEF20A033
 Syed Abdullah Zaidi--------BSEF20A044 
 
-
+here is the jira.csv file
 [Jira.csv](https://github.com/SabdullahZ/to_do_list_cpp/files/12873447/Jira.csv)
 
 
