@@ -10,6 +10,6 @@ here is the jira.csv file:
 [Jira.csv](https://github.com/SabdullahZ/to_do_list_cpp/files/12873447/Jira.csv)
 
 here is backlog link
-[Backlog]https://bsef20a044.atlassian.net/jira/software/projects/TDLC/boards/4/backlog
+[Backlog](https://bsef20a044.atlassian.net/jira/software/projects/TDLC/boards/4/backlog)
 
 
